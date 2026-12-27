@@ -1,6 +1,6 @@
 # 리액티브 노치 개인정보처리방침
 
-Reactive Notch Privacy Policy
+[Reactive Notch Privacy Policy (English)](en.md)
 
 리액티브 노치(이하 '앱')는 회원 가입이 없고, 개발자가 운영하는 서버도 없습니다. 노트, 복사한 글, 캡처, 일정, AI와 나눈 대화는 이용자의 기기 안에서만 처리하며, 개발자는 이 내용을 받거나 볼 수 없습니다. 광고와 이용자 추적도 없습니다.
 
