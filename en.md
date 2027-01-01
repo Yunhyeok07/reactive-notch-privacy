@@ -23,13 +23,13 @@ Everything below is used only to show and run the feature it belongs to, and sta
 - **The name of the app in front**: Used only to hide music in the island while the app playing it is in front. Not stored.
 - **Your weather city and app settings**: Kept until you change them or uninstall the app.
 
-The app does not use location permission. Weather is requested only for the city you choose. Notification access is used only to find out what music is playing. The contents of notifications are not read.
+The app does not use location permission. Weather is requested only for the city or map spot you choose. Notification access is used only to find out what music is playing. The contents of notifications are not read.
 
 ## Information that leaves your device
 
 The app communicates outside your device only in the cases below. Notes, copied text, captures, events and AI chats do not leave your device unless you send them yourself.
 
-- **Weather: MET Norway, the Norwegian Meteorological Institute**: When you choose a city, its coordinates and your IP address are sent, and remain in MET Norway's access logs.
+- **Weather: MET Norway, the Norwegian Meteorological Institute**: When you choose a city or a spot on the map, its coordinates and your IP address are sent, and remain in MET Norway's access logs.
 - **AI model download: Hugging Face (United States and elsewhere)**: When you choose to download, your IP address and the names of the files are sent.
 - **Text recognition component: Google ML Kit (United States and elsewhere)**: The device maker and model, Android version, app version, an identifier unique to each installation, processing speed and errors are sent over HTTPS for diagnostics and usage analysis. Screen images and recognized text are not sent. This cannot be turned off in the app.
 - **LocalSend: devices on the same Wi-Fi**: Your device name and the files and text you choose are sent. They do not pass through an internet server. Your device name is visible while the Shelf page is open, or while receiving is set to "Always".
