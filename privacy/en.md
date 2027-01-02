@@ -1,6 +1,6 @@
 # Reactive Notch Privacy Policy
 
-[한국어](README.md)
+[한국어](ko.md)
 
 Reactive Notch ("the app") has no sign-up, and the developer runs no server. Your notes, copied text, captures, events and AI chats are kept on your device. The developer never receives them and cannot see them. There are no ads and no tracking.
 
