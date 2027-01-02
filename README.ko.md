@@ -4,7 +4,7 @@
 
 **태블릿**의 카메라 노치를 살아 있는 섬으로 바꾸는 안드로이드 앱입니다. 갤럭시 탭 S9 Ultra를 기준으로 만들었고, 안드로이드 12 이상의 다른 태블릿에서도 쓸 수 있습니다. 노치가 없는 태블릿에서는 위쪽 가운데에 작은 섬이 뜹니다.
 
-### [APK 내려받기](https://github.com/Yunhyeok07/reactive-notch-app/releases/latest) · [소개 영상 보기](media/reactive-notch.mp4)
+### [APK 내려받기 (0.11.0)](download/ReactiveNotch-0.11.0.apk?raw=true) · [소개 영상 보기](media/reactive-notch.mp4)
 
 [![움직이는 리액티브 노치](media/preview.gif)](media/reactive-notch.mp4)
 
@@ -28,11 +28,11 @@
 
 ## 설치
 
-1. 태블릿에서 [Releases](https://github.com/Yunhyeok07/reactive-notch-app/releases/latest)의 `ReactiveNotch-….apk`를 받아 엽니다. 물어보면 브라우저의 앱 설치를 허용합니다.
+1. 태블릿에서 [APK를 내려받아](download/ReactiveNotch-0.11.0.apk?raw=true) 엽니다. 물어보면 브라우저의 앱 설치를 허용합니다.
 2. 앱을 열고 권한 안내를 따릅니다. 접근성 서비스는 섬을 그리고 단축키를 알아채는 데 쓰고, 켜기 전에 무엇을 읽는지 알려 줍니다.
 3. 접근성 스위치가 회색이면 **앱 정보 → ⋮ → 제한된 설정 허용**을 누르고 다시 시도합니다.
 
-새 버전은 그대로 덮어 설치하면 되고, 앱의 내용은 남습니다.
+새 버전은 그대로 덮어 설치하면 되고, 앱의 내용은 남습니다. 바뀐 점과 파일 확인 값은 [download](download/)에 있습니다.
 
 ## AI 쓰기
 
@@ -48,7 +48,7 @@
 
 ## 의견 보내기
 
-태블릿 모델, 안드로이드 버전, 생긴 일을 [이슈](https://github.com/Yunhyeok07/reactive-notch-app/issues)에 적거나 yunhyeook@gmail.com으로 보내 주세요. 이슈는 누구나 볼 수 있으니 개인 정보는 적지 마세요.
+태블릿 모델, 안드로이드 버전, 생긴 일을 [이슈](../../issues)에 적거나 yunhyeook@gmail.com으로 보내 주세요. 이슈는 누구나 볼 수 있으니 개인 정보는 적지 마세요.
 
 ## 만든 재료
 

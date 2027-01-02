@@ -4,7 +4,7 @@
 
 An Android app that turns the camera notch of a **tablet** into an interactive island. It was designed around the Galaxy Tab S9 Ultra and works on other Android 12+ tablets too. On tablets without a notch, a small island appears at the top center.
 
-### [Download the APK](https://github.com/Yunhyeok07/reactive-notch-app/releases/latest) · [Watch the video](media/reactive-notch.mp4)
+### [Download the APK (0.11.0)](download/ReactiveNotch-0.11.0.apk?raw=true) · [Watch the video](media/reactive-notch.mp4)
 
 [![Reactive Notch in motion](media/preview.gif)](media/reactive-notch.mp4)
 
@@ -28,11 +28,11 @@ Available in English, Korean, Simplified Chinese, Japanese and Spanish.
 
 ## Install
 
-1. On your tablet, download `ReactiveNotch-….apk` from [Releases](https://github.com/Yunhyeok07/reactive-notch-app/releases/latest) and open it. Allow your browser to install apps if asked.
+1. On your tablet, [download the APK](download/ReactiveNotch-0.11.0.apk?raw=true) and open it. Allow your browser to install apps if asked.
 2. Open the app and follow the permission steps. The accessibility service draws the island and detects the shortcuts. The app explains what it reads before asking.
 3. If the accessibility switch is gray, go to **App info → ⋮ → Allow restricted settings**, then try again.
 
-Updates install over the existing version and keep your data.
+Updates install over the existing version and keep your data. Version notes and checksums are in [download](download/).
 
 ## Using the AI
 
@@ -48,7 +48,7 @@ No account, no ads, no tracking, and no server of ours. Read the [privacy policy
 
 ## Feedback
 
-Please [open an issue](https://github.com/Yunhyeok07/reactive-notch-app/issues) with your tablet model, Android version and what happened, or write to yunhyeook@gmail.com. Issues are public, so leave out personal information.
+Please [open an issue](../../issues) with your tablet model, Android version and what happened, or write to yunhyeook@gmail.com. Issues are public, so leave out personal information.
 
 ## Credits
 
