@@ -4,11 +4,11 @@
 
 An Android app that turns the camera notch of a **tablet** into an interactive island. It was designed around the Galaxy Tab S9 Ultra and works on other Android 12+ tablets too. On tablets without a notch, a small island appears at the top center.
 
-### [Download the APK (0.11.0)](download/ReactiveNotch-0.11.0.apk?raw=true) · [Watch the video](media/reactive-notch.mp4)
+### [Download the APK](../../releases) · [Watch the video](media/reactive-notch.mp4)
 
 [![Reactive Notch in motion](media/preview.gif)](media/reactive-notch.mp4)
 
-> **This is an early test version.** It works in landscape only. Phones are not supported.
+> Works in **landscape** only. Phones are not supported.
 
 ## What it does
 
@@ -28,11 +28,11 @@ Available in English, Korean, Simplified Chinese, Japanese and Spanish.
 
 ## Install
 
-1. On your tablet, [download the APK](download/ReactiveNotch-0.11.0.apk?raw=true) and open it. Allow your browser to install apps if asked.
+1. On your tablet, download the `ReactiveNotch` APK from [Releases](../../releases) and open it. Allow your browser to install apps if asked.
 2. Open the app and follow the permission steps. The accessibility service draws the island and detects the shortcuts. The app explains what it reads before asking.
 3. If the accessibility switch is gray, go to **App info → ⋮ → Allow restricted settings**, then try again.
 
-Updates install over the existing version and keep your data. Version notes and checksums are in [download](download/).
+Updates install over the existing version and keep your data.
 
 ## Using the AI
 
